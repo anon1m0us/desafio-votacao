@@ -1,0 +1,19 @@
+{"properties": [
+  {
+    "name": "app.autocreate.session",
+    "type": "java.lang.String",
+    "description": "A description for 'app.autocreate.session'"
+  },
+  {
+    "name": "app.autocreate.session",
+    "description": "A description for 'app.autocreate.session'"
+  },
+  {
+    "name": "app.autocreate.session.duration",
+    "description": "A description for 'app.autocreate.session.duration'"
+  },
+  {
+    "name": "app.callback.domain",
+    "description": "A description for 'app.callback.domain'"
+  }
+]}
